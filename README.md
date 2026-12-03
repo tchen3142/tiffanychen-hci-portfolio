@@ -1,6 +1,6 @@
 # Tiffany Chen — HCI Portfolio
 
-A lightweight HTML/CSS/JavaScript portfolio website featuring two collaborative human-centered design projects, research documentation, and a developing HCI research interest.
+A lightweight HTML/CSS/JavaScript portfolio website featuring two collaborative human-centered design projects and one independent early-stage prototype.
 
 ## Featured projects
 
@@ -9,6 +9,9 @@ Human-centered healthcare communication concept developed in a five-person team 
 
 ### [Accessible Payment App Redesign](projects/payment-redesign/README.md)
 Collaborative usability research and proposed redesign of digital payment workflows (2022). **Tiffany's contribution:** User interviews and usability testing. The [case study maps anonymized findings to design opportunities](projects/payment-redesign/README.md#research-evidence-observations-and-design-implications). Includes a [research/process summary](projects/payment-redesign/design-process.md) and the [final team presentation](Seminar%20in%20Human%20Factor%20Design/Final%20Redesign%20Presentation.pptx).
+
+### [Pointe Passport — Personal Pointe Shoe Fitting Journal](projects/pointe-passport/README.md)
+Independent HCI concept (2026) exploring how dancers of different ages can record and compare pointe shoe fitting experiences. Includes an [interactive browser prototype](https://tchen3142.github.io/tiffanychen-hci-portfolio/projects/pointe-passport/) with local storage, foot-shape onboarding, shoe history, and a dancer dashboard. AI-assisted prototype; research and usability testing are planned, not completed.
 
 ## Portfolio website
 
@@ -24,7 +27,7 @@ To publish via GitHub Pages, use **Settings → Pages → Deploy from a branch �
 
 Lumo's original team assets are now organized in `projects/lumo/` under **Recordings**, **Interviews Conducted**, **Prototypes**, **Storyboards**, **Research and Planning**, **Meetings and Planning**, and **presentations**. The two curated case studies live under `projects/`. Some larger presentations are linked to their [original project repository](https://github.com/tchen3142/IEME4200FinalProject), because the connected transfer could not copy every binary file automatically.
 
-**Privacy & authorship:** Both projects were completed by teams. Team credits appear in each project README. Research notes include named interview participants and should be reviewed or redacted before sharing the repository as a public admissions portfolio. The case studies do not claim that these concepts were deployed or clinically validated.
+**Privacy & authorship:** Lumo and Payment App Redesign were completed by teams. Pointe Passport is an independent concept with AI-assisted prototyping. Team credits appear in each project README. Research notes include named interview participants and should be reviewed or redacted before sharing the repository as a public admissions portfolio. The case studies do not claim that these concepts were deployed or clinically validated.
 
 ## Preservation
 
