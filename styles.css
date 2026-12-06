@@ -139,3 +139,6 @@ h2{font-size:clamp(2.3rem,4.5vw,3.7rem);margin:14px 0 17px}
   .project-card,.button{transition:none}
   .project-card:hover{transform:none}
 }
+
+/* Preserve paragraph breaks in the About introduction supplied in config.js. */
+#about-text{white-space:pre-line}
